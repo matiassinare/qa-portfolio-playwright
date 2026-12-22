@@ -1,10 +1,13 @@
 {
   "name": "qa-portfolio-playwright",
   "version": "1.0.0",
-  "description": "Ejemplo de suite E2E con Playwright + TypeScript usando el patron Page Object Model",
+  "description": "Suite E2E y de API con Playwright + TypeScript",
   "scripts": {
     "test": "playwright test",
-    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --project=ui",
+    "test:api": "playwright test --project=api",
+    "test:headed": "playwright test --project=ui --headed",
+    "typecheck": "tsc --noEmit",
     "report": "playwright show-report"
   },
   "devDependencies": {
